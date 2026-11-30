@@ -123,11 +123,6 @@ Abid et al., A Primer on Deep Learning in Genomics
 
 COSMIC / TCGA concepts referenced for biological context
 
-## ✨ Author
-
-Akshat Kumar
-B.Tech CSE & Biosciences, IIIT Delhi
-
 Visualization: Matplotlib, Seaborn
 
 Models: ANN, 1D CNN
